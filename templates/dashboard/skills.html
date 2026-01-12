@@ -1,0 +1,270 @@
+
+{% extends "dashboard/base.html" %}
+
+{% block title %}Core Competencies - Dashboard{% endblock %}
+
+{% block page_title %}Core Competencies{% endblock %}
+
+{% block content %}
+<div class="page-title-section mb-5">
+    <h1 class="display-6 fw-bold mb-2">Technical Mastery</h1>
+    <p class="text-muted fs-5">Quantify your professional expertise and operational intelligence</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-7">
+        <div class="card border-0 shadow-lg h-100">
+            <div class="card-header bg-black-50 py-4 px-4">
+                <h5 class="mb-0 text-white fw-bold">
+                    <i class="fas fa-rocket me-2 text-gold"></i>Skill Orchestration
+                </h5>
+            </div>
+            <div class="card-body p-4 p-xl-5">
+                <form method="POST" id="skillsForm" action="{{ url_for('dashboard.skills') }}">
+                    <div id="skillsContainer">
+                        {% if data.skills %}
+                            {% for skill in data.skills %}
+                                <div class="row skill-row mb-5 animate-fadeIn align-items-center">
+                                    <div class="col-md-6 mb-3 mb-md-0">
+                                        <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-gold-muted mb-2">Competency Name</label>
+                                        <input type="text" class="form-control form-control-lg bg-black-25" name="skill_name[]" 
+                                               value="{{ skill.name }}" required placeholder="e.g. Distributed Systems">
+                                    </div>
+                                    <div class="col-md-4 mb-3 mb-md-0">
+                                        <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-gold-muted mb-2">Mastery Index</label>
+                                        <input type="range" class="form-range skill-range custom-range" name="skill_level[]" 
+                                               min="0" max="100" value="{{ skill.level }}">
+                                        <div class="d-flex justify-content-between mt-2">
+                                            <span class="small text-muted">Aptitude</span>
+                                            <span class="percentage-display gold-text fw-bold fs-5">{{ skill.level }}%</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-2 d-flex align-items-center justify-content-end pt-md-4">
+                                        <button type="button" class="btn-premium-action btn-premium-danger rounded-circle remove-skill-btn">
+                                            <i class="fas fa-trash-alt"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        {% else %}
+                            <div class="row skill-row mb-5">
+                                <div class="col-md-6 mb-3 mb-md-0">
+                                    <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-muted mb-2">Competency Name</label>
+                                    <input type="text" class="form-control form-control-lg" name="skill_name[]" 
+                                           placeholder="e.g. System Architecture" required>
+                                </div>
+                                <div class="col-md-4 mb-3 mb-md-0">
+                                    <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-muted mb-2">Mastery Index</label>
+                                    <input type="range" class="form-range skill-range" name="skill_level[]" 
+                                           min="0" max="100" value="85">
+                                    <div class="d-flex justify-content-between mt-2">
+                                        <span class="small text-muted">Aptitude</span>
+                                        <span class="percentage-display gold-text fw-bold fs-5">85%</span>
+                                    </div>
+                                </div>
+                                <div class="col-md-2 d-flex align-items-center justify-content-end pt-md-4">
+                                    <button type="button" class="btn btn-outline-danger btn-sm rounded-circle p-2 remove-skill-btn height-38px">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="mt-5 pt-4 border-top border-secondary d-flex flex-column flex-md-row gap-3 justify-content-between align-items-center">
+                        <button type="button" class="btn btn-outline-gold px-4 py-2 w-100 w-md-auto" id="addSkillBtn">
+                            <i class="fas fa-plus me-2"></i>Add Competency
+                        </button>
+                        <button type="submit" class="btn btn-gold-gradient px-5 py-2 w-100 w-md-auto shadow-lg">
+                            <i class="fas fa-shield-alt me-2"></i>Persist Expertise
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div class="card border-0 shadow-lg sticky-top-100 h-auto">
+            <div class="card-header bg-black-50 py-4 px-4">
+                <h5 class="mb-0 text-white fw-bold">
+                    <i class="fas fa-broadcast-tower me-2 text-gold"></i>Expertise Analytics
+                </h5>
+            </div>
+            <div class="card-body p-4 p-xl-5">
+                <div id="previewContainer">
+                    <!-- Dynamic Intelligence visualization -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const container = document.getElementById('skillsContainer');
+    const addBtn = document.getElementById('addSkillBtn');
+    const skillsForm = document.getElementById('skillsForm');
+
+    // ✅ إعداد دالة لتحديث عرض النسبة المئوية
+    function setupRangeListener(rangeInput) {
+        if (!rangeInput) return;
+        
+        rangeInput.addEventListener('input', function(e) {
+            const parent = this.closest('.col-md-4');
+            if (parent) {
+                const display = parent.querySelector('.percentage-display');
+                if (display) {
+                    display.textContent = this.value + '%';
+                    updatePreview();
+                }
+            }
+        });
+    }
+
+    // ✅ إعداد دالة لربط حدث الحذف بالأزرار
+    function setupRemoveButton(btn) {
+        if (!btn) return;
+        
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            const skillRow = this.closest('.skill-row');
+            if (skillRow) {
+                // إضافة animation للحذف
+                skillRow.style.opacity = '0';
+                skillRow.style.transition = 'opacity 0.3s ease';
+                
+                setTimeout(() => {
+                    skillRow.remove();
+                    updatePreview();
+                }, 300);
+            }
+        });
+    }
+
+    // ✅ إعداد أزرار الحذف الموجودة بالفعل
+    document.querySelectorAll('.remove-skill-btn').forEach(setupRemoveButton);
+
+    // ✅ إعداد range inputs الموجودة
+    document.querySelectorAll('.skill-range').forEach(setupRangeListener);
+
+    // ✅ زر إضافة مهارة جديدة
+    if (addBtn) {
+        addBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            const skillRow = document.createElement('div');
+            skillRow.className = 'row skill-row mb-5 animate-fadeIn align-items-center';
+            skillRow.innerHTML = `
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-gold-muted mb-2">Competency Name</label>
+                    <input type="text" class="form-control form-control-lg bg-black-25" name="skill_name[]" 
+                           placeholder="e.g. Distributed Systems" required>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <label class="form-label small text-uppercase fw-bold letter-spacing-1 text-gold-muted mb-2">Mastery Index</label>
+                    <input type="range" class="form-range skill-range custom-range" name="skill_level[]" 
+                           min="0" max="100" value="50">
+                    <div class="d-flex justify-content-between mt-2">
+                        <span class="small text-muted">Aptitude</span>
+                        <span class="percentage-display gold-text fw-bold fs-5">50%</span>
+                    </div>
+                </div>
+                <div class="col-md-2 d-flex align-items-center justify-content-end pt-md-4">
+                    <button type="button" class="btn-premium-action btn-premium-danger rounded-circle remove-skill-btn">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+            `;
+            
+            if (container) {
+                container.appendChild(skillRow);
+                
+                // إعداد معالجات الأحداث للعناصر الجديدة
+                const newRangeInput = skillRow.querySelector('.skill-range');
+                const newRemoveBtn = skillRow.querySelector('.remove-skill-btn');
+                
+                setupRangeListener(newRangeInput);
+                setupRemoveButton(newRemoveBtn);
+                
+                // تحديث المعاينة
+                updatePreview();
+                
+                // تركيز المؤشر على حقل الإدخال الجديد
+                const newNameInput = skillRow.querySelector('input[name="skill_name[]"]');
+                if (newNameInput) {
+                    newNameInput.focus();
+                }
+            }
+        });
+    }
+
+    // ✅ معالجة تحديثات المدخلات النصية
+    if (container) {
+        container.addEventListener('input', function(e) {
+            // تحديث المعاينة عند تغيير أسماء المهارات
+            if (e.target.name === 'skill_name[]') {
+                updatePreview();
+            }
+        });
+    }
+    
+    // التهيئة الأولية
+    updatePreview();
+});
+
+// ✅ تحديث المعاينة
+function updatePreview() {
+    const previewContainer = document.getElementById('previewContainer');
+    if (!previewContainer) return;
+
+    const skillNames = document.querySelectorAll('input[name="skill_name[]"]');
+    const skillLevels = document.querySelectorAll('input[name="skill_level[]"]');
+    
+    previewContainer.innerHTML = '';
+    
+    if (skillNames.length === 0) {
+        previewContainer.innerHTML = `
+            <div class="col-12 text-center text-muted">
+                <i class="fas fa-star fa-3x mb-3 opacity-50"></i>
+                <p>No skills added yet</p>
+            </div>
+        `;
+        return;
+    }
+    
+    let hasSkills = false;
+    for (let i = 0; i < skillNames.length; i++) {
+        if (skillNames[i].value.trim()) {
+            hasSkills = true;
+            const skillPreview = document.createElement('div');
+            skillPreview.className = 'mb-4';
+            skillPreview.innerHTML = `
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="skill-name fw-bold text-white">${skillNames[i].value}</span>
+                    <span class="skill-percentage text-gold fw-bold">${skillLevels[i].value}%</span>
+                </div>
+                <div class="progress" style="height: 8px;">
+                    <div class="progress-bar" style="width: ${skillLevels[i].value}%; background: linear-gradient(90deg, #D4AF37 0%, #FFD700 100%);"></div>
+                </div>
+            `;
+            previewContainer.appendChild(skillPreview);
+        }
+    }
+    
+    if (!hasSkills) {
+        previewContainer.innerHTML = `
+            <div class="col-12 text-center text-muted">
+                <i class="fas fa-star fa-3x mb-3 opacity-50"></i>
+                <p>No skills added yet</p>
+            </div>
+        `;
+    }
+}
+</script>
+{% endblock %}

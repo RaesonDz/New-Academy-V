@@ -1,0 +1,135 @@
+/* 
+   ================================================================
+   COMPONENT: BUTTONS
+   ================================================================
+*/
+
+/* Unified Button System */
+.btn-premium-action {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius-md) !important;
+    transition: var(--transition-base);
+    border: var(--border-width) solid var(--border-color);
+    background: var(--bg-secondary);
+    color: var(--primary-color);
+}
+
+.btn-premium-action:hover {
+    background: var(--primary-color);
+    color: #fff !important;
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.2);
+}
+
+.btn-premium-danger {
+    color: #ff4d4d;
+    border-color: rgba(255, 77, 77, 0.2);
+}
+
+.btn-premium-danger:hover {
+    background: #ff4d4d !important;
+    color: #fff !important;
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(255, 77, 77, 0.2);
+}
+
+/* Hero Section Buttons */
+.hero-buttons .btn {
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 14px 35px;
+    transition: all var(--transition-base);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.hero-buttons .btn-primary {
+    background: var(--gold-gradient);
+    border: none;
+    color: #000 !important;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+}
+
+.hero-buttons .btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.45);
+}
+
+.hero-buttons .btn-outline-primary {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color) !important;
+    box-shadow: inset 0 0 20px rgba(212, 175, 55, 0.1);
+}
+
+.hero-buttons .btn-outline-primary:hover {
+    background: var(--gold-gradient);
+    color: #000 !important;
+    border-color: transparent;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+}
+
+/* About Section Button */
+.about-content .btn {
+    background: var(--gold-gradient);
+    border: none;
+    color: #000 !important;
+    font-weight: 700;
+    padding: 12px 30px;
+    border-radius: 8px;
+    transition: all var(--transition-base);
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.25);
+}
+
+.about-content .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.35);
+}
+
+/* Project Overlay Buttons */
+.project-overlay .btn {
+    background: var(--gold-gradient);
+    color: #000 !important;
+    border: none;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+    transition: all var(--transition-fast);
+}
+
+.project-overlay .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* Contact Submit Button */
+.contact-submit-btn {
+    background: var(--gold-gradient);
+    border: none;
+    color: #000 !important;
+    font-weight: 700;
+    padding: 16px;
+    border-radius: 8px;
+    transition: all var(--transition-base);
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+}
+
+.contact-submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(212, 175, 55, 0.4);
+}
+
+.contact-submit-btn:active {
+    transform: translateY(-1px);
+}

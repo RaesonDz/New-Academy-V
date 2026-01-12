@@ -1,0 +1,161 @@
+/* 
+   ================================================================
+   COMPONENT: CARDS
+   ================================================================
+*/
+
+/* Card System */
+.card, .project-card {
+    background: var(--bg-secondary);
+    border: var(--border-width) solid var(--border-color);
+    border-radius: var(--border-radius-lg);
+    backdrop-filter: blur(12px);
+    transition: var(--transition-base);
+    overflow: hidden;
+}
+
+.card:hover, .project-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Project Card Styles */
+.project-card {
+    background: var(--bg-secondary);
+    border: 1.5px solid var(--border-color);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all var(--transition-base);
+    cursor: pointer;
+    position: relative;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gold-gradient);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-base);
+    z-index: 2;
+}
+
+.project-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.25);
+    transform: translateY(-8px);
+}
+
+.project-card:hover::before {
+    transform: scaleX(1);
+}
+
+.project-image {
+    position: relative;
+    overflow: hidden;
+    height: 240px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all var(--transition-base);
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.08) rotate(0.5deg);
+}
+
+.project-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(212, 175, 55, 0.1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    backdrop-filter: blur(5px);
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h5 {
+    color: var(--text-primary);
+    font-weight: 800;
+    margin-bottom: 10px;
+    font-feature-settings: "kern" 1, "liga" 1;
+    letter-spacing: 0.3px;
+    font-size: 1.1rem;
+}
+
+.project-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    letter-spacing: 0.2px;
+    word-spacing: 0.1em;
+    font-feature-settings: "kern" 1, "liga" 1;
+}
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.project-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tech .badge {
+    background: var(--bg-primary);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.project-tech .badge:hover {
+    background: var(--primary-color);
+    color: #000;
+}
+
+/* Chat bubble radius overrides moved from inline styles to classes */
+.me-bubble {
+    border-bottom-right-radius: 4px !important;
+}
+
+.you-bubble {
+    border-bottom-left-radius: 4px !important;
+}
+
+/* Unread messages row border */
+.unread-border {
+    border-left: 4px solid var(--primary-gold) !important;
+}

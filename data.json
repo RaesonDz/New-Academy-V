@@ -1,0 +1,780 @@
+{
+  "name": "Demo Portfolio - Codexx",
+  "title": "Web Developer & Designer",
+  "description": "Experience the power of Codexx Academy Platform with this interactive demo",
+  "photo": "static/assets/profile-placeholder.svg",
+  "about": "Welcome to the Codexx Academy Platform! This is a live demo showcasing all the features available in our professional portfolio management system. Feel free to explore and customize this demo to see how your portfolio would look.",
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 88
+    },
+    {
+      "name": "React.js",
+      "level": 85
+    },
+    {
+      "name": "Python",
+      "level": 80
+    }
+  ],
+  "projects": [],
+  "contact": {
+    "email": "demo@codexx.com",
+    "phone": "+1 234 567 8900",
+    "location": "San Francisco, CA"
+  },
+  "social": {},
+  "messages": [],
+  "visitors": {
+    "total": 0,
+    "today": [],
+    "unique_ips": []
+  },
+  "settings": {
+    "theme": "luxury-gold"
+  },
+  "clients": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "Codexx",
+      "password_hash": "scrypt:32768:8:1$nrWFHdckDVIfV3HI$e93d200277188286e6387879fb86c7332a34d6e58e56795a962c2ed54bc3ff6593877e9aba4a0a8e81435f44ace5fd5b94c3fd4f91740015199847dd05a7eff3",
+      "email": "Raesondark@gmail.com",
+      "role": "user",
+      "is_demo": false,
+      "created_at": "2026-01-03 13:35:41"
+    },
+    {
+      "id": 2,
+      "username": "Raeson",
+      "password_hash": "scrypt:32768:8:1$TRiCeZPXBW2KiFGD$46927bcffa4b797e10a68b688259df4e7ad383cee82718101d94142b7414f6e914318cb7fd4ecaef0a43d5ce15f4bab4fbd79d2aca053f8cdfb8a1ca59394649",
+      "email": "sarah@example.com",
+      "role": "user",
+      "is_demo": true,
+      "created_at": "2026-01-04 16:45:21"
+    },
+    {
+      "id": 3,
+      "username": "admin",
+      "password_hash": "scrypt:32768:8:1$uvy8cJ8eS0t2TtKe$c26080f3ac9c735ae483257e060bd090be96f0790798ec529621ac8dd4ca1f27fa3a5f6eaf8d8cdaa74f4220fd2945f12f3ebf3c1ebae3e65602587c8eaeeda5",
+      "email": "sarah@example.com",
+      "role": "admin",
+      "is_demo": false,
+      "created_at": "2026-01-05 20:23:18"
+    }
+  ],
+  "portfolios": {
+    "sarah_stratege": {
+      "username": "sarah_stratege",
+      "name": "Sarah Chen",
+      "title": "Global Strategy Director",
+      "description": "Strategic business consultant focused on digital transformation.",
+      "about": "Driving growth through data-backed insights and revolutionary corporate strategies.",
+      "photo": "/static/images/profiles/sarah.png",
+      "skills": [
+        {
+          "name": "Business Strategy",
+          "level": 98
+        },
+        {
+          "name": "Market Analysis",
+          "level": 92
+        }
+      ],
+      "projects": [
+        {
+          "title": "Market Expansion",
+          "description": "Growth strategy for emerging markets.",
+          "image": "/static/images/projects/growth_roadmap.png"
+        },
+        {
+          "title": "Digital Transformation",
+          "description": "Modernizing legacy operations.",
+          "image": "/static/images/projects/urban_park.png"
+        },
+        {
+          "title": "ESG Strategy",
+          "description": "Sustainability framework development.",
+          "image": "/static/images/projects/cloud_infra.png"
+        }
+      ],
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "contact": {
+        "email": "sarah@codexx.academy",
+        "phone": "+1 555 987 6543",
+        "location": "Singapore"
+      },
+      "social": {
+        "linkedin": "sarahchen",
+        "github": "sarahstrat",
+        "twitter": "sarah_biz"
+      }
+    },
+    "marcus_builds": {
+      "username": "marcus_builds",
+      "name": "Marcus Thorne",
+      "title": "Principal Architect",
+      "description": "Award-winning architect focused on sustainable urban design.",
+      "about": "Designing the future of cities with a focus on ecology and community well-being.",
+      "photo": "/static/images/profiles/marcus.png",
+      "skills": [
+        {
+          "name": "Sustainable Design",
+          "level": 96
+        },
+        {
+          "name": "Urban Planning",
+          "level": 88
+        }
+      ],
+      "projects": [
+        {
+          "title": "Eco-Park Design",
+          "description": "Sustainable city green space.",
+          "image": "/static/images/projects/urban_park.png"
+        },
+        {
+          "title": "Skyline Eco-Tower",
+          "description": "Carbon-neutral residential high-rise.",
+          "image": "/static/images/projects/site_plan.png"
+        },
+        {
+          "title": "Modular Living",
+          "description": "Sustainable housing solutions.",
+          "image": "/static/images/projects/api_gateway.png"
+        }
+      ],
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "contact": {
+        "email": "marcus@codexx.academy",
+        "phone": "+1 555 444 3322",
+        "location": "Berlin, Germany"
+      },
+      "social": {
+        "linkedin": "marcusthorne",
+        "github": "marcusarch",
+        "twitter": "marcus_builds"
+      }
+    },
+    "admin": {
+      "username": "admin",
+      "name": "",
+      "title": "",
+      "description": "",
+      "about": "",
+      "photo": "",
+      "skills": [],
+      "projects": [],
+      "messages": [],
+      "clients": [],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "location": ""
+      },
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "visitors": {
+        "total": 0,
+        "today": [],
+        "unique_ips": []
+      }
+    },
+    "Codexx": {
+      "username": "Codexx",
+      "name": "codexx",
+      "title": "",
+      "description": "",
+      "about": "",
+      "photo": "static/assets/uploads/profile_Codexx_20260111_003223_photo_2025-12-01_18-53-08.jpg",
+      "skills": [
+        {
+          "name": "Photoshopd",
+          "level": 81
+        }
+      ],
+      "projects": [],
+      "messages": [
+        {
+          "id": 1,
+          "name": "Codexx",
+          "email": "",
+          "message": "hi",
+          "date": "2026-01-11 00:02:50",
+          "read": true,
+          "category": "internal",
+          "receiver_id": "admin"
+        }
+      ],
+      "clients": [
+        {
+          "id": 1,
+          "name": "Dark Raeson",
+          "email": "raesondark@gmail.com",
+          "phone": "0549990984",
+          "company": "Fzlz",
+          "project_title": "uyya",
+          "project_description": "Project Description",
+          "status": "delivered",
+          "price": "45",
+          "deadline": "2026-01-06",
+          "start_date": "2026-01-09",
+          "notes": "Workflow Status *",
+          "created_at": "2026-01-05 19:10:10",
+          "status_updated_at": "2026-01-05 19:12:32"
+        }
+      ],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "location": ""
+      },
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "settings": {
+        "theme": "clean-light"
+      },
+      "visitors": {
+        "total": 76,
+        "today": [
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 16:57:04",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:09:34",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:09:37",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:12:51",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:12:59",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:13:16",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:13:34",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:16:53",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:22:09",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:22:13",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:22:21",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:25:11",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:25:15",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:25:43",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:26:37",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:34:57",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:36:35",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:36:38",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:36:48",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:36:50",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:37:14",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:38:59",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:54:35",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:54:53",
+            "date": "2026-01-09"
+          },
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 18:00:07",
+            "date": "2026-01-09"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "21:17:43"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "21:25:18"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "21:45:21"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "23:06:51"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "23:33:39"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "23:40:04"
+          },
+          {
+            "date": "2026-01-10",
+            "ip": "127.0.0.1",
+            "time": "23:58:38"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:22:17"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:24:24"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:25:17"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:25:54"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:27:41"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:32:28"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:37:28"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:38:04"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:38:29"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:39:07"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:41:35"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:42:32"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:42:52"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "00:43:29"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "08:46:09"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "08:46:15"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "09:17:30"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:13:31"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:13:42"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:42:14"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:46:29"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:46:53"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:48:00"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:48:00"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:49:33"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:54:14"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:54:53"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:55:37"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:56:33"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:57:58"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:58:19"
+          },
+          {
+            "date": "2026-01-11",
+            "ip": "127.0.0.1",
+            "time": "23:58:53"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:01:03"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:05:56"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:06:54"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:17:05"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:17:17"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:18:27"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:23:27"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:24:10"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:24:50"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:25:57"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:27:47"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:29:01"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:34:11"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:37:31"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:41:45"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:42:28"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:44:15"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:48:09"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:49:06"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:50:30"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "00:55:03"
+          },
+          {
+            "date": "2026-01-12",
+            "ip": "127.0.0.1",
+            "time": "01:05:49"
+          }
+        ],
+        "unique_ips": [
+          "105.235.129.143, 10.83.0.252",
+          "105.235.129.143, 10.83.8.202",
+          "105.235.129.96, 10.83.9.41",
+          "105.235.128.200, 10.83.11.57",
+          "105.235.129.143, 10.83.7.56",
+          "105.235.129.143, 10.83.6.121",
+          "127.0.0.1",
+          "105.235.128.200, 10.83.4.152",
+          "105.235.129.143, 10.83.2.115",
+          "105.235.128.200, 10.83.3.104",
+          "105.235.128.200, 10.83.5.121",
+          "105.235.129.143, 10.83.10.80",
+          "105.235.129.143, 10.83.4.162",
+          "105.235.128.200, 10.83.2.115",
+          "105.235.129.96, 10.83.11.57"
+        ]
+      },
+      "notifications": {
+        "telegram": {
+          "bot_token": "8115051779:AAFy7tE7gB3rDqwo6uCD3PXpk9eNS3BkByA",
+          "chat_id": "5464520756",
+          "configured_at": "2026-01-11 09:27:57"
+        }
+      }
+    },
+    "Raeson": {
+      "username": "Raeson",
+      "name": "",
+      "title": "",
+      "description": "",
+      "about": "",
+      "photo": "",
+      "skills": [],
+      "projects": [],
+      "messages": [
+        {
+          "id": "deae64de-6408-4cea-980b-815142551bd4",
+          "name": "COEX",
+          "email": "codexxrs@outlook.sa",
+          "message": "Request Type: partnership\nInterest Area: design\nCompany: Xomm\nSeriousness: soon\nPreferred Contact: email\n\nMessage: Hi how are you",
+          "date": "2026-01-04 16:51:07",
+          "read": true,
+          "category": "portfolio"
+        },
+        {
+          "id": "e8a61ec7-a702-4360-a6fb-509e2d07629e",
+          "name": "Raeson",
+          "email": "raesonrs@gmail.com",
+          "message": "Request Type: service\nInterest Area: design\nCompany: Xomm\nSeriousness: soon\nPreferred Contact: email\n\nMessage:  We respect your privacy. Your information will only be used to respond to your inquiry. ",
+          "date": "2026-01-04 17:03:53",
+          "read": true,
+          "category": "portfolio"
+        }
+      ],
+      "clients": [],
+      "contact": {
+        "email": "",
+        "phone": "",
+        "location": ""
+      },
+      "social": {
+        "linkedin": "",
+        "github": "",
+        "twitter": ""
+      },
+      "settings": {
+        "theme": "luxury-gold"
+      },
+      "visitors": {
+        "total": 4,
+        "today": [
+          {
+            "ip": "127.0.0.1",
+            "timestamp": "2026-01-09 17:04:58",
+            "date": "2026-01-09"
+          }
+        ],
+        "unique_ips": [
+          "105.235.132.66, 10.83.3.203",
+          "127.0.0.1",
+          "105.235.132.66, 10.83.7.181",
+          "105.235.132.66, 10.83.0.252"
+        ]
+      }
+    }
+  }
+}
